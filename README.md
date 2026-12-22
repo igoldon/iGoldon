@@ -91,7 +91,6 @@ SOCIAL ENGINEERING    [██████████████████░
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=igoldon&theme=dark&hide_border=true&background=000000&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=00ff41&dates=00ff41)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=igoldon&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true)
 
 </div>
 
