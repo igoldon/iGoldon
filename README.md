@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001a00,100:000000&height=220&section=header&text=iGoldon&fontSize=90&fontColor=00ff41&fontAlignY=35&desc=%5B%20ACCESS%20GRANTED%20%5D%20%7C%20root%40igoldon%3A~%23&descAlignY=60&descSize=20&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001a00,100:000000&height=220&section=header&text=iGoldon&fontSize=90&fontColor=00ff41&fontAlignY=35&desc=%5B%20ACCESS%20GRANTED%20%5D%20%7C%20root%40iGoldon%3A~%23&descAlignY=60&descSize=20&animation=twinkling" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=600&color=00FF41&center=true&vCenter=true&width=760&lines=%24+rm+-rf+%2Fdoubt;%24+./exploit+--target=the_world;%24+whoami+%3E%3E+legend.txt;YOUR+FIREWALL+IS+MY+WELCOME+MAT;NO+SYSTEM+IS+SAFE.)](https://git.io/typing-svg)
 
@@ -23,11 +23,11 @@
 ```
 
 ```bash
-root@igoldon:~# ./scan --target=internet --mode=god
+root@iGoldon:~# ./scan --target=internet --mode=god
 [+] 4,294,967,296 hosts scanned... 0 firewalls survived.
 [+] Exploits loaded: 1337 | Shells obtained: ∞ | Traces left: 0
 
-root@igoldon:~# cat ~/.philosophy
+root@iGoldon:~# cat ~/.philosophy
 "They build walls. I build ladders."
 "Patch Tuesday is my Christmas."
 "Your password was 'password123'. I didn't even need Hydra."
@@ -108,7 +108,7 @@ SOCIAL ENGINEERING    [██████████████████░
 
 ### ☠ ENTER AT YOUR OWN RISK ☠
 
-*⚡ root@igoldon — logged in since 2019, never logged out.*
+*⚡ root@iGoldon — logged in since 2019, never logged out.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001a00,100:000000&height=120&section=footer&animation=twinkling" width="100%"/>
 
